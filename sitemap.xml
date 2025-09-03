@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+
+
+<url>
+  <loc>https://icicst-2025.netlify.app/</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://icicst-2025.netlify.app/dates</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://icicst-2025.netlify.app/tracks</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://icicst-2025.netlify.app/committee</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://icicst-2025.netlify.app/advisory</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://icicst-2025.netlify.app/techical</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://icicst-2025.netlify.app/speakers</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://icicst-2025.netlify.app/submission</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://icicst-2025.netlify.app/fee</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://icicst-2025.netlify.app/venue</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://icicst-2025.netlify.app/contact</loc>
+  <lastmod>2025-07-29T09:06:33+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+
+</urlset>

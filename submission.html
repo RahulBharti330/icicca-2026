@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Official website for ICICST 2025 - International Conference on Innovative Computing Science and Technologies. Organized by NIT Jalandhar.">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="ICICST, International Conference, NIT Jalandhar, Computing, Science, Technologies, Innovation, Research, Academia">
+    <title>ICICST 2026</title>
+    <link rel="icon" href="image/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+    <header class="navbar">
+  <nav class="nav-container">
+    <div class="logo">
+      <img src="image/logo_250.png" alt="Conference Logo" />
+      <img src="image/logo_icicst-removebg-preview.png" alt="Conference Logo" />
+    </div>
+
+    <!-- Hamburger button -->
+    <button class="hamburger" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dates.html">Important Dates</a></li>
+      <li><a href="tracks.html">Tracks</a></li>
+      <li class="dropdown">
+        <a href="#">Committee ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="committee.html">Organizing Head</a></li>
+          <li><a href="advisory.html">Advisory Committee</a></li>
+          <li><a href="techical.html">Technical Committee</a></li>
+        </ul>
+      </li>
+      <li><a href="speakers.html">Keynote Speakers</a></li>
+      <li><a href="submission.html">Submission</a></li>
+      <li><a href="fee.html">Registration Fee</a></li>
+      <li><a href="venue.html">Venue</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>    
+  </nav>
+</header>
+
+<section class="submission-section">
+  <div class="container">
+    <h2 class="section-title">Author Guidelines</h2>
+
+    <div class="submission-content">
+      <h3>Instructions for Preparing Manuscripts</h3>
+      <p>Prospective authors are invited to submit full-length original research papers. In submitting a manuscript to ICICST 2026, authors acknowledge that no paper substantially similar in content has been or will be submitted to another journal, conference or workshop during the review period. In such a case, the paper will be rejected without review.</p>
+
+      <p>Papers must be electronically submitted to the Microsoft CMT paper submission portal before the deadline expires without exception.</p>
+
+      <p>Authors should prepare their manuscripts of 10–15 pages (including all text, figures, and references). The manuscript must be submitted in PDF format only and the file size of your manuscript should not exceed 10 MB as per guidelines of Springer-CCIS Series (<a href="#">Click</a>). If the final manuscript in Springer format exceeds 15 pages, there will be some additional charges for each extra page.</p>
+
+      <p>Use a proper tool to convert the resulting source into a PDF document that has only scalable fonts with all fonts embedded.</p>
+
+      <p>The images embedded in the paper must not contain transparent pixels (i.e., an alpha-channel of a transparent color) since this could lead to problems when displaying or printing the PDF.</p>
+
+      <p>The PDF manuscript must not have Adobe Document Protection or Document Security enabled.</p>
+
+      <!-- <h3>Proceedings</h3>
+      <p>The proceedings of the conference will be published by <strong>Scopus Indexed – Springer</strong> in Communications in Computer and Information Science series (CCIS). CCIS is abstracted/indexed in DBLP, Google Scholar, EI-Compendex, Mathematical Reviews, SCImago, Scopus. CCIS volumes are also generally submitted for inclusion in ISI Proceedings.</p>  -->
+
+      <h3>Preparing Your Paper</h3>
+      <p>For your convenience, we have summarized in the “Author Guidelines” document how a proceedings paper should be structured, how elements (headings, figures, references) should be formatted using our predefined styles, etc. We also give some insight on how your paper will be typeset at ICICST. The PDF of the Authors Guidelines can be downloaded here: <a href="https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines">Proceedings Guidelines for Authors</a>.</p>
+
+      <p>Authors must use the manuscript template specified here. The LaTeX and Word templates can be downloaded from the following links:</p>
+      <ul>
+        <a href="assets/latex.zip" download>LaTeX Template</a><br>
+        <a href="assets/word.zip" download>Word Template</a>
+      </ul>
+
+      <h3>Instruction for Manuscript Submission</h3>
+      <p>The manuscript has to be uploaded online at the ICICST 2026 Microsoft Research paper submission portal at the following link: <a href="https://cmt3.research.microsoft.com/ICICST2026">[Submission Portal]</a></p>
+
+      <p><strong>⮞ Acknowledgement:The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</strong> </p>
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <p>© Copyright 2025, All Rights Reserved NIT Jalandhar</p>
+    <p>Designed by <a href="https://www.linkedin.com/in/rahul-bharti-893015195">Rahul Bharti</a></p>
+  </div>
+</footer>
+
+
+</body>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    const dropdowns = document.querySelectorAll('.dropdown');
+
+    // Toggle mobile menu
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active'); // For hamburger animation (optional)
+    });
+
+    // Toggle dropdown menus on mobile
+    dropdowns.forEach(dropdown => {
+      const link = dropdown.querySelector('a');
+      link.addEventListener('click', (e) => {
+        // Prevent default only on mobile
+        if(window.innerWidth <= 768) {
+          e.preventDefault();
+          dropdown.classList.toggle('active');
+        }
+      });
+    });
+  });
+</script>
+
+</html>
+

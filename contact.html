@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Official website for ICICST 2025 - International Conference on Innovative Computing Science and Technologies. Organized by NIT Jalandhar.">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="ICICST, International Conference, NIT Jalandhar, Computing, Science, Technologies, Innovation, Research, Academia">
+    <title>ICICST 2026</title>
+    <link rel="icon" href="image/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+    <header class="navbar">
+  <nav class="nav-container">
+    <div class="logo">
+      <img src="image/logo_250.png" alt="Conference Logo" />
+      <img src="image/logo_icicst-removebg-preview.png" alt="Conference Logo" />
+    </div>
+
+    <!-- Hamburger button -->
+    <button class="hamburger" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dates.html">Important Dates</a></li>
+      <li><a href="tracks.html">Tracks</a></li>
+      <li class="dropdown">
+        <a href="#">Committee ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="committee.html">Organizing Head</a></li>
+          <li><a href="advisory.html">Advisory Committee</a></li>
+          <li><a href="techical.html">Technical Committee</a></li>
+        </ul>
+      </li>
+      <li><a href="speakers.html">Keynote Speakers</a></li>
+      <li><a href="submission.html">Submission</a></li>
+      <li><a href="fee.html">Registration Fee</a></li>
+      <li><a href="venue.html">Venue</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>    
+  </nav>
+</header>
+
+<section id="about-nitj" class="about-section">
+  <div class="container">
+    <h2>About NIT Jalandhar</h2>
+    <p>
+      Dr B R Ambedkar National Institute of Technology was established in the year 1987 as Regional Engineering College and was given the status of National Institute of Technology (Deemed University) by the Government of India on October 17, 2002 under the aegis of Ministry of Education (Shiksha Mantralaya), New Delhi. Now the Ministry of Education (Shiksha Mantralaya), Government of India has declared the Institute as “Institute of National Importance” under the act of Parliament-2007. A large number of reputed Industrial houses in the country visit the Institution and select the final year students as Engineers/ Management Trainees. As one of the National Institutes of Technology (NIT), the Institute has the responsibility of providing high quality education in Engineering, Technology and Sciences to produce competent technical and scientific manpower for the country. The Institute offers BTech, MTech, MSc, MBA and PhD programmes in the several disciplines of Engineering, Technology and Sciences.
+    </p>
+
+    <h3>About the Department of Information Technology</h3>
+    <p>
+      Established in the year 2013, the Department of Information Technology is the youngest among the 12 departments at Dr B R Ambedkar NIT Jalandhar. Since then, it has grown to be a center for excellence, innovation, and research with dedicated faculty & staff, highly motivated students, state-of-the-art facilities, and an innovative teaching-learning environment. The department offers undergraduate programmes B. Tech in Information Technology and post-graduate programme M. Tech in Data Analytics, and Ph.D. programmes are also offered by the department. The Department of Information Technology provides the best academic path to its students for building and developing their bright future in core areas such as  AI & Machine Learning, Data Science, Computer Vision, Image Processing, IoT and Embedded Systems, Network and Information Security.
+    </p>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+    <p>For any queries or information, feel free to reach out to us.</p>
+
+    <div class="contact-card">
+      <i class="fas fa-envelope"></i>
+      <span>icicst2026@nitj.ac.in</span>
+    </div>
+    <div class="contact-card">
+      <i class="fas fa-phone"></i>
+      <span>+91-7843902280</span>
+    </div>
+    <div class="contact-card">
+      <i class="fas fa-phone"></i>
+      <span>+91-9007960872</span>
+    </div>
+  </div>
+</section>
+
+
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <p>© Copyright 2025, All Rights Reserved NIT Jalandhar</p>
+    <p>Designed by <a href="https://www.linkedin.com/in/rahul-bharti-893015195">Rahul Bharti</a></p>
+  </div>
+</footer>
+
+
+</body>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    const dropdowns = document.querySelectorAll('.dropdown');
+
+    // Toggle mobile menu
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active'); // For hamburger animation (optional)
+    });
+
+    // Toggle dropdown menus on mobile
+    dropdowns.forEach(dropdown => {
+      const link = dropdown.querySelector('a');
+      link.addEventListener('click', (e) => {
+        // Prevent default only on mobile
+        if(window.innerWidth <= 768) {
+          e.preventDefault();
+          dropdown.classList.toggle('active');
+        }
+      });
+    });
+  });
+</script>
+
+</html>
+

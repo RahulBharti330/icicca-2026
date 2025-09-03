@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Official website for ICICST 2025 - International Conference on Innovative Computing Science and Technologies. Organized by NIT Jalandhar.">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="ICICST, International Conference, NIT Jalandhar, Computing, Science, Technologies, Innovation, Research, Academia">
+    <title>ICICST 2026</title>
+    <link rel="icon" href="image/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dates.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+    <header class="navbar">
+  <nav class="nav-container">
+    <div class="logo">
+      <img src="image/logo_250.png" alt="Conference Logo" />
+      <img src="image/logo_icicst-removebg-preview.png" alt="Conference Logo" />
+    </div>
+
+    <!-- Hamburger button -->
+    <button class="hamburger" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dates.html">Important Dates</a></li>
+      <li><a href="tracks.html">Tracks</a></li>
+      <li class="dropdown">
+        <a href="#">Committee ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="committee.html">Organizing Head</a></li>
+          <li><a href="advisory.html">Advisory Committee</a></li>
+          <li><a href="techical.html">Technical Committee</a></li>
+        </ul>
+      </li>
+      <li><a href="speakers.html">Keynote Speakers</a></li>
+      <li><a href="submission.html">Submission</a></li>
+      <li><a href="fee.html">Registration Fee</a></li>
+      <li><a href="venue.html">Venue</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>    
+  </nav>
+</header>
+
+<main>
+<section class="keynote-speakers">
+  <h2>Keynote Speakers</h2>
+  <p class="intro">Learn from distinguished researchers and industry leaders who are shaping the future of technology.</p>
+
+  <div class="speakers-list">
+
+    <div class="speaker-card">
+      <div class="speaker-photo">
+        <img src="image/keynote speakers/Prof_Ashutosh.jpeg" alt="Prof. Ashutosh K. Singh">
+      </div>
+      <div class="speaker-info">
+        <h3>Prof. Ashutosh K. Singh</h3>
+        <p class="affiliation">NIT Kurukshetra & Director IIIT Bhopal</p>
+        <p class="topic">AI & Sustainable Technologies</p>
+      </div>
+    </div>
+
+    <div class="speaker-card">
+      <div class="speaker-photo">
+        <img src="image/keynote speakers/Rajeev.jpeg" alt="Prof. Rajeev Srivastava">
+      </div>
+      <div class="speaker-info">
+        <h3>Prof. Rajeev Srivastava</h3>
+        <p class="affiliation">IIT(BHU) Varanasi & Director IIIT Ranchi</p>
+        <p class="topic">Advanced Computing Systems</p>
+      </div>
+    </div>
+
+    <div class="speaker-card">
+      <div class="speaker-photo">
+        <img src="image/keynote speakers/M_tanveer.jpeg" alt="Prof. M Tanveer">
+      </div>
+      <div class="speaker-info">
+        <h3>Prof. M Tanveer</h3>
+        <p class="affiliation">IIT Indore</p>
+        <p class="topic">Machine Learning & AI</p>
+      </div>
+    </div>
+
+    <div class="speaker-card">
+      <div class="speaker-photo">
+        <img src="image/keynote speakers/Prof_Shekhar.jpg" alt="Dr. Shekhar Verma">
+      </div>
+      <div class="speaker-info">
+        <h3>Dr. Shekhar Verma</h3>
+        <p class="affiliation">IIIT Allahabad</p>
+        <p class="topic">Communication Systems</p>
+      </div>
+    </div>
+
+    <div class="speaker-card">
+      <div class="speaker-photo">
+        <img src="image/keynote speakers/rajesh-m-hegde.jpg" alt="Prof. Rajesh M. Hegde">
+      </div>
+      <div class="speaker-info">
+        <h3>Prof. Rajesh M. Hegde</h3>
+        <p class="affiliation">IIT Kanpur</p>
+        <p class="topic">Signal Processing</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <p>© Copyright 2025, All Rights Reserved NIT Jalandhar</p>
+    <p>Designed by <a href="https://www.linkedin.com/in/rahul-bharti-893015195">Rahul Bharti</a></p>
+  </div>
+</footer>
+
+
+</body>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    const dropdowns = document.querySelectorAll('.dropdown');
+
+    // Toggle mobile menu
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active'); // For hamburger animation (optional)
+    });
+
+    // Toggle dropdown menus on mobile
+    dropdowns.forEach(dropdown => {
+      const link = dropdown.querySelector('a');
+      link.addEventListener('click', (e) => {
+        // Prevent default only on mobile
+        if(window.innerWidth <= 768) {
+          e.preventDefault();
+          dropdown.classList.toggle('active');
+        }
+      });
+    });
+  });
+</script>
+
+</html>
+
