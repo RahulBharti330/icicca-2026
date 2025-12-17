@@ -9,293 +9,256 @@ body {
   padding-top: 60px; /* Push content below fixed navbar */
 }
 
+
+
+/* =========================
+   NAVBAR BASE
+========================= */
 .navbar {
   position: fixed;
   top: 0;
   width: 100%;
   z-index: 1000;
-  background-color: rgba(255, 255, 255, 0.85); /* translucent white */
+  background: rgba(255, 255, 255, 0.9);
   border-bottom: 1px solid #ccc;
-  backdrop-filter: blur(8px); /* smooth background blur */
-  -webkit-backdrop-filter: blur(8px); /* Safari support */
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   padding: 10px 20px;
 }
 
-/* Flex container for nav items and logo */
+/* =========================
+   NAV CONTAINER
+========================= */
 .nav-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
 }
 
-/* Navigation links container */
-.nav-links {
-    list-style: none;
-    display: flex;
-    gap: 18px;
-    padding-right: 4%;
-}
-
-/* Each nav item */
-.nav-links li {
-    position: relative;
-    color: rgb(201, 196, 196);
-}
-
-/* Nav links style */
-.nav-links li a {
-    text-decoration: none;
-    color: #888888;
-    font-weight: 600;
-    padding: 8px 12px;
-    display: block;
-    transition: background-color 0.3s ease;
-}
-
-.nav-links li a:hover {
-    color: #222;
-}
-
-/* Dropdown submenu */
-.dropdown-menu {
-    display: none;
-    position: absolute;
-    top: 100%; /* below parent */
-    left: 0;
-    background-color: white;
-    border: 1px solid #ddd;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
-    min-width: 220px;
-    flex-direction: column;
-    z-index: 1000;
-    list-style: none; /* This removes the bullet points */
-    padding: 0;
-    margin: 0;
-}
-
-/* Dropdown items */
-.dropdown-menu li {
-    border-bottom: 1px solid #eee;
-    list-style: none;
-}
-
-.dropdown-menu li:last-child {
-    border-bottom: none;
-}
-
-.dropdown-menu li a {
-    padding: 10px 15px;
-    font-weight: normal;
-    color: #888888;
-    white-space: nowrap;
-}
-
-
-.dropdown-menu li a:hover {
-    color: #222;
-}
-
-/* Show dropdown on hover */
-.dropdown:hover .dropdown-menu {
-    display: flex;
-    flex-direction: column;
-}
-
-/* Logo container on right */
+/* =========================
+   LOGOS
+========================= */
 .logo {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding-left: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
 }
 
 .logo img {
-    height: 40px; /* adjust as needed */
-    width: auto;
-    display: block;
+  height: 40px;
+  width: auto;
+  display: block;
 }
 
-.logo h1 {
-    font-size: 1.5rem;
-    font-weight: bold;
-    color: #222;
+/* Desktop + Tablet default */
+.left-logo {
+  order: 1;
 }
 
-/* Hamburger button styles - hidden on desktop */
+.right-logo {
+  order: 3;
+}
+
+/* =========================
+   NAV LINKS
+========================= */
+.nav-links {
+  order: 2;
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  flex: 1;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #888;
+  font-weight: 600;
+  padding: 6px 10px;
+  display: block;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #222;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  min-width: 220px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  z-index: 1000;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* =========================
+   HAMBURGER
+========================= */
 .hamburger {
+  order: 4;
   display: none;
   flex-direction: column;
-  justify-content: space-around;
+  justify-content: space-between;
   width: 26px;
   height: 20px;
-  background: transparent;
+  background: none;
   border: none;
   cursor: pointer;
-  padding: 0;
-  box-sizing: content-box;
-  z-index: 1100; /* above nav links */
+  margin-left: auto;
+  z-index: 1200;
 }
 
 .hamburger span {
-  width: 100%;
   height: 3px;
-  background-color: #888;
+  width: 100%;
+  background: #888;
   border-radius: 2px;
   transition: all 0.3s ease;
 }
 
-.hamburger.active span:nth-child(1) {
-  transform: rotate(45deg) translate(5px, 5px);
-}
+/* =========================
+   TABLET VIEW
+========================= */
+@media (max-width: 1024px) {
 
-.hamburger.active span:nth-child(2) {
-  opacity: 0;
-}
-
-.hamburger.active span:nth-child(3) {
-  transform: rotate(-45deg) translate(5px, -5px);
-}
-
-@media (min-width: 769px) and (max-width: 1024px) {
   .hamburger {
     display: flex;
+  }
+
+  /* Keep logos on edges */
+  .left-logo {
+    margin-right: auto;
+  }
+
+  .right-logo {
+    margin-left: auto;
   }
 
   .nav-links {
     position: fixed;
     top: 60px;
     right: -100%;
-    width: 70%;
-    max-width: 280px;
+    width: 75%;
+    max-width: 320px;
     height: 100vh;
-    background-color: rgba(255, 255, 255, 0.97);
+    background: rgba(255,255,255,0.97);
     backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    box-shadow: -4px 0 8px rgba(0, 0, 0, 0.1);
+    box-shadow: -4px 0 8px rgba(0,0,0,0.1);
     flex-direction: column;
-    padding-top: 40px;
-    gap: 20px;
+    padding: 25px 20px;
+    gap: 16px;
     transition: right 0.3s ease;
-    z-index: 1050;
+    z-index: 1100;
+    justify-content: flex-start;
+    text-align: left;
   }
 
   .nav-links.active {
     right: 0;
   }
-
-  .nav-links li a {
-    font-size: 1.2rem;
-    padding: 10px 20px;
-  }
-
-  .dropdown-menu {
-    position: static;
-    background: transparent;
-    box-shadow: none;
-    padding-left: 15px;
-  }
-
-  .dropdown-menu {
-    display: none;
-  }
-
-  .dropdown.active > .dropdown-menu {
-    display: flex;
-  }
-
-  .dropdown > a::after {
-    content: ' ▸';
-    float: right;
-    transition: transform 0.3s ease;
-  }
-
-  .dropdown.active > a::after {
-    transform: rotate(90deg);
-  }
 }
 
+@media (min-width: 769px) and (max-width: 1024px) {
 
-/* Show hamburger on small screens */
-@media (max-width: 768px) {
-  .logo {
-    padding-left: 0px; /* Reduce from 25px to 10px */
+  /* Ensure normal row layout */
+  .nav-container {
+    display: flex;
+    align-items: center;
   }
 
+  /* Left logo stays at far left */
+  .left-logo {
+    order: 1;
+    margin-right: auto;
+  }
+
+  /* Right logo comes next, just before hamburger */
+  .right-logo {
+    order: 2;
+    margin-right: 12px;
+  }
+
+  /* Hamburger always at far right */
   .hamburger {
     display: flex;
+    order: 3;
+    margin-left: 0;
   }
 
-  /* Hide nav links initially on mobile */
+  /* Nav menu stays off-canvas */
   .nav-links {
-  position: fixed;
-  top: 60px;
-  right: -100%;
-  width: 75%; /* instead of 70% */
-  max-width: none; /* remove fixed width */
-  height: 100vh;
-  background-color: rgba(255, 255, 255, 0.97);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  box-shadow: -4px 0 8px rgba(0,0,0,0.1);
-  flex-direction: column;
-  padding-top: 25px;
-  padding-left: 20px;     /* ensure left alignment */
-  padding-right: 20px;    /* avoid text hugging the edge */
-  gap: 18px;              /* reduce gap slightly for uniformity */
-  transition: right 0.3s ease;
-  z-index: 1050;
-  text-align: left;       /* align text */
-  font-size: 1rem;      /* make font uniform */
+    order: 4;
+  }
 }
 
 
-  /* Show nav links when menu is active */
-  .nav-links.active {
-    right: 0;
+
+/* =========================
+   MOBILE VIEW (LOGOS LEFT)
+========================= */
+@media (max-width: 768px) {
+
+  .nav-container {
+    justify-content: space-between;
   }
 
-  /* Nav links styles inside menu */
-  .nav-links li {
-    color: #555;
+  /* Logos remain on left */
+  .left-logo,
+  .right-logo {
+    order: 1;
   }
 
-  .nav-links li a {
-    font-size: 1.2rem;
-    padding: 10px 20px;
-    color: #333;
+  /* Add spacing between logo groups */
+  .left-logo {
+    margin-right: 12px;
   }
 
-  /* Dropdown menu inside mobile nav */
-  .dropdown-menu {
-    position: static;
-    box-shadow: none;
-    border: none;
-    min-width: 100%;
-    background: transparent;
-    padding-left: 15px;
+  .right-logo {
+    margin-left: 12px;
   }
 
-  /* Show dropdown always on mobile */
-  .dropdown-menu {
-    display: none;
-    flex-direction: column;
-  }
-
-  .dropdown.active > .dropdown-menu {
+  /* Hamburger stays right */
+  .hamburger {
     display: flex;
-  }
-
-  /* Change dropdown arrow */
-  .dropdown > a::after {
-    content: ' ▸';
-    float: right;
-    transition: transform 0.3s ease;
-  }
-
-  .dropdown.active > a::after {
-    transform: rotate(90deg);
+    order: 2;
+    margin-left: auto;
   }
 }
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+@media (max-width: 480px) {
+  .logo img {
+    height: 34px;
+  }
+}
+
+
 
 
 /* Backround section */
